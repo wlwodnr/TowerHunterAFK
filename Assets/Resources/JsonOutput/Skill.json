@@ -1,0 +1,222 @@
+[
+  {
+    "Id": "skill_dragonkick_01",
+    "Name": "드래곤펀치",
+    "RequiredCost": 2,
+    "SkillDamage": 3,
+    "SkillType": "SingleTarget_SelfSpawn",
+	"PrefabPath": "DragonPunch",
+	"SkillDuration": 2000,
+	"MotionDuration": 500
+  },
+  {
+    "Id": "skill_blueexplosion_01",
+    "Name": "블루익스플로전",
+    "RequiredCost": 2,
+    "SkillDamage": 3,
+    "SkillType": "MultiTarget_SelfSpawn",
+	"PrefabPath": "BlueExplosion",
+	"SkillDuration": 2500,
+	"MotionDuration": 1700
+  },
+  {
+    "Id": "skill_meteor_01",
+    "Name": "메테오",
+    "RequiredCost": 2,
+    "SkillDamage": 3,
+    "SkillType": "SingleTarget",
+	"PrefabPath": "Meteor",
+	"SkillDuration": 2500,
+	"MotionDuration": 1000
+  },
+  {
+    "Id": "skill_knives_01",
+    "Name": "칼날비",
+    "RequiredCost": 2,
+    "SkillDamage": 5,
+    "SkillType": "MultiTarget_SelfSpawn",
+	"PrefabPath": "Knives",
+	"SkillDuration": 4000,
+	"MotionDuration": 1000
+  },
+  {
+    "Id": "skill_meteorshower_01",
+    "Name": "메테오샤워",
+    "RequiredCost": 3,
+    "SkillDamage": 10,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "MeteorShower",
+	"SkillDuration": 2500,
+	"MotionDuration": 1000
+  },
+  {
+    "Id": "skill_energyexplosion_01",
+    "Name": "에너지익스플로젼",
+    "RequiredCost": 2,
+    "SkillDamage": 4,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "EnergyExplosion",
+	"SkillDuration": 2500,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_flowerslash_01",
+    "Name": "플라워슬래쉬",
+    "RequiredCost": 2,
+    "SkillDamage": 4,
+    "SkillType": "MultiTarget_SelfSpawn",
+	"PrefabPath": "FlowerSlash",
+	"SkillDuration": 3000,
+	"MotionDuration": 200
+  },
+  {
+    "Id": "skill_frontspikesattack_01",
+    "Name": "전방스파이크어택",
+    "RequiredCost": 3,
+    "SkillDamage": 10,
+    "SkillType": "MultiTarget_SelfSpawn",
+	"PrefabPath": "FrontSpikesAttack",
+	"SkillDuration": 2000,
+	"MotionDuration": 800
+  },
+  {
+    "Id": "skill_heal_01",
+    "Name": "힐",
+    "RequiredCost": 2,
+    "SkillDamage": -5,
+    "SkillType": "SelfTarget",
+	"PrefabPath": "Heal",
+	"SkillDuration": 2000,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_redball_01",
+    "Name": "붉은공",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "RedBall",
+	"SkillDuration": 3000,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_orangeBeam_01",
+    "Name": "주황빔",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "OrangeBeam",
+	"SkillDuration": 1800,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_columnelectric_01",
+    "Name": "전기기둥",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "ColumnElectric",
+	"SkillDuration": 1800,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_darkenergy_01",
+    "Name": "다크에너지",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "DarkEnergy",
+	"SkillDuration": 3000,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_devilorange_01",
+    "Name": "데빌오렌지",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "DevilOrange",
+	"SkillDuration": 3000,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_earthshatter_01",
+    "Name": "대지분쇄",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget_SelfSpawn",
+	"PrefabPath": "EarthShatter",
+	"SkillDuration": 2000,
+	"MotionDuration": 1500
+  },
+  {
+    "Id": "skill_electricstrike_01",
+    "Name": "일렉트릭스트라이크",
+    "RequiredCost": 4,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "ElectricStrike",
+	"SkillDuration": 3000,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_Projectile_01",
+    "Name": "보스_투사체스킬_블루",
+    "RequiredCost": 2,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget",
+	"PrefabPath": "ProjectileCometBlue",
+	"SkillDuration": 2000,
+	"MotionDuration": 1400
+  },
+  {
+    "Id": "skill_LightningSpark_01",
+    "Name": "보스_스킬_라이트닝스파크",
+    "RequiredCost": 2,
+    "SkillDamage": 20,
+    "SkillType": "MultiTarget_SelfSpawn",
+	"PrefabPath": "LightningSpark",
+	"SkillDuration": 2500,
+	"MotionDuration": 1700
+  },
+  {
+    "Id": "skill_LightningRain_01",
+    "Name": "보스_스킬_라이트닝레인",
+    "RequiredCost": 2,
+    "SkillDamage": 20,
+    "SkillType": "SingleTarget",
+	"PrefabPath": "LightningRain",
+	"SkillDuration": 2000,
+	"MotionDuration": 0
+  },
+  {
+    "Id": "skill_MagicSparks_01",
+    "Name": "보스_스킬_매직스파크",
+    "RequiredCost": 2,
+    "SkillDamage": 20,
+    "SkillType": "SingleTarget",
+	"PrefabPath": "MagicSparks",
+	"SkillDuration": 1500,
+	"MotionDuration": 300
+  },
+  {
+    "Id": "skill_WindCircle_01",
+    "Name": "보스_스킬_윈드서클",
+    "RequiredCost": 2,
+    "SkillDamage": 20,
+    "SkillType": "SingleTarget",
+	"PrefabPath": "WindCircle",
+	"SkillDuration": 5000,
+	"MotionDuration": 1000
+  },
+  {
+    "Id": "skill_BuffSkill_01",
+    "Name": "보스_스킬_버프",
+    "RequiredCost": 1,
+    "SkillDamage": 20,
+    "SkillType": "SelfTarget",
+	"PrefabPath": "BuffSkill",
+	"SkillDuration": 3000,
+	"MotionDuration": 0
+  }
+]
